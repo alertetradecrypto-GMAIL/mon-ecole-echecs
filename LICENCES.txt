@@ -1,0 +1,3 @@
+Pièces d'échecs : Colin M. L. Burnett (Cburnett), Wikimedia Commons, licence BSD / GFDL / GPL.
+Problèmes tactiques : base ouverte de Lichess (database.lichess.org), CC0.
+Polices Alegreya et Alegreya Sans : Juan Pablo del Peral, Huerta Tipográfica, SIL Open Font License 1.1.
