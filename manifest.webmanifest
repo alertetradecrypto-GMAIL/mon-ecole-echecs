@@ -2,7 +2,7 @@
  "name": "Mon école d'échecs",
  "short_name": "Échecs",
  "lang": "fr",
- "id": "./",
+ "id": "/mon-ecole-echecs/",
  "start_url": "./index.html",
  "scope": "./",
  "display": "standalone",

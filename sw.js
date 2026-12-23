@@ -1,6 +1,6 @@
 // Garde le jeu sur la tablette pour qu'il s'ouvre sans connexion.
 // Les fichiers sont servis depuis la copie locale, puis rafraîchis en arrière-plan.
-const PREFIXE="ecole-echecs-",CACHE=PREFIXE+"1";
+const PREFIXE="ecole-echecs-",CACHE=PREFIXE+"2";
 const FICHIERS=["./", "index.html", "manifest.webmanifest", "icone-192.png", "icone-512.png", "icone-masque-512.png", "alegreya-latin-700-normal.woff2", "alegreya-sans-latin-400-normal.woff2", "alegreya-sans-latin-500-normal.woff2", "alegreya-sans-latin-700-normal.woff2"];
 self.addEventListener("install",e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FICHIERS)).then(()=>self.skipWaiting())));
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith(PREFIXE)&&x!==CACHE).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
